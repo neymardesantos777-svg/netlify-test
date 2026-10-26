@@ -1,11 +1,10 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Free Forex Pip Calculator — Instant Pip Value for Any Pair | WorldBankFx</title>
-  <meta name="description" content="Free Forex Pip Calculator by WorldBankFx — Instantly calculate pip value for any currency pair including XAUUSD gold and BTCUSD bitcoin. Real-time results, no button click needed.">
-  <meta name="keywords" content="pip calculator, forex calculator, pip value calculator, XAUUSD pip calculator, gold pip calculator, BTCUSD pip calculator, forex tools, position sizing, risk management, WorldBankFx">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Forex Pip Calculator: Pip Value for Any Pair | WorldBankFx</title>
+  <meta name="description" content="Free forex pip calculator: get pip value and profit or loss for any pair, gold or Bitcoin. Enter lots and pips and add your own live rate. No sign-up.">
   <meta name="author" content="WorldBankFx">
   <meta name="robots" content="index, follow">
   <link rel="canonical" href="https://worldbankfx.netlify.app/pip-calculator">
@@ -13,406 +12,242 @@
   <!-- Open Graph -->
   <meta property="og:type" content="website">
   <meta property="og:url" content="https://worldbankfx.netlify.app/pip-calculator">
-  <meta property="og:title" content="Free Pip Calculator — Instant Pip Value for Any Forex Pair | WorldBankFx">
-  <meta property="og:description" content="Calculate pip value instantly for any currency pair including Gold (XAUUSD) and Bitcoin (BTCUSD). Real-time results, no click needed.">
+  <meta property="og:title" content="Forex Pip Calculator: Pip Value for Any Pair | WorldBankFx">
+  <meta property="og:description" content="Free forex pip calculator: pip value and profit or loss for any pair, gold or Bitcoin, with an editable exchange rate. Instant, no sign-up.">
   <meta property="og:image" content="https://worldbankfx.netlify.app/og-image.jpg">
+<meta property="og:locale" content="en_US">
+<meta property="og:image:alt" content="WorldBankFx — free forex course, trading calculators and psychology games">
+<meta property="og:image:height" content="630">
+<meta property="og:image:width" content="1200">
   <meta property="og:site_name" content="WorldBankFx">
 
   <!-- Twitter Card -->
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:site" content="@worldbank_fx">
   <meta name="twitter:url" content="https://worldbankfx.netlify.app/pip-calculator">
-  <meta name="twitter:title" content="Free Pip Calculator | WorldBankFx">
-  <meta name="twitter:description" content="Instantly calculate pip value for any forex pair including Gold and Bitcoin. Free tool, real-time results.">
+  <meta name="twitter:title" content="Forex Pip Calculator | WorldBankFx">
+  <meta name="twitter:description" content="Pip value and profit or loss for any forex pair, gold or Bitcoin. Free, instant, with your own live rate.">
   <meta name="twitter:image" content="https://worldbankfx.netlify.app/og-image.jpg">
+<meta name="twitter:image:alt" content="WorldBankFx — free forex course, trading calculators and psychology games">
 
   <!-- Structured Data -->
   <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@graph": [
-      {
-        "@type": "WebApplication",
-        "name": "Forex Pip Calculator",
-        "description": "Free forex pip calculator that instantly calculates pip value for any currency pair including XAUUSD (Gold) and BTCUSD (Bitcoin). Real-time results with no button click required.",
-        "url": "https://worldbankfx.netlify.app/pip-calculator",
-        "applicationCategory": "FinanceApplication",
-        "genre": "Forex Tools",
-        "operatingSystem": "Web",
-        "offers": { "@type": "Offer", "price": "0", "priceCurrency": "USD" },
-        "creator": {
-          "@type": "Organization",
-          "name": "WorldBankFx",
-          "url": "https://worldbankfx.netlify.app"
-        }
+{
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "WebApplication",
+      "name": "Forex Pip Calculator",
+      "description": "Free forex pip calculator: pip value and profit or loss for any currency pair, gold, silver, Bitcoin or Ethereum, with an editable exchange rate for non-USD pairs.",
+      "url": "https://worldbankfx.netlify.app/pip-calculator",
+      "applicationCategory": "FinanceApplication",
+      "applicationSubCategory": "Educational forex calculator",
+      "genre": "Forex Tools",
+      "operatingSystem": "Any (web browser)",
+      "isAccessibleForFree": true,
+      "inLanguage": "en",
+      "featureList": [
+        "Pip value for 25+ pairs and 4 metals/crypto",
+        "Lot size from 0.01 to 1,000",
+        "Editable conversion rate",
+        "Shareable link",
+        "Copy result"
+      ],
+      "offers": {
+        "@type": "Offer",
+        "price": "0",
+        "priceCurrency": "USD"
       },
-      {
-        "@type": "BreadcrumbList",
-        "itemListElement": [
-          { "@type": "ListItem", "position": 1, "name": "Home", "item": "https://worldbankfx.netlify.app/" },
-          { "@type": "ListItem", "position": 2, "name": "Pip Calculator", "item": "https://worldbankfx.netlify.app/pip-calculator" }
-        ]
+      "creator": {
+        "@type": "Organization",
+        "name": "WorldBankFx",
+        "url": "https://worldbankfx.netlify.app"
       }
-    ]
-  }
+    },
+    {
+      "@type": "BreadcrumbList",
+      "itemListElement": [
+        {
+          "@type": "ListItem",
+          "position": 1,
+          "name": "Home",
+          "item": "https://worldbankfx.netlify.app/"
+        },
+        {
+          "@type": "ListItem",
+          "position": 2,
+          "name": "Pip Calculator",
+          "item": "https://worldbankfx.netlify.app/pip-calculator"
+        }
+      ]
+    },
+    {
+      "@type": "FAQPage",
+      "mainEntity": [
+        {
+          "@type": "Question",
+          "name": "What is a pip in forex?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A pip is the standard unit used to measure a price move. On most pairs, such as EUR/USD, one pip is 0.0001. On pairs quoted in Japanese yen, such as USD/JPY, one pip is 0.01. If EUR/USD moves from 1.0850 to 1.0875, it has moved 25 pips."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How much is one pip worth?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "It depends on the pair, your lot size and the exchange rate. On pairs where the US dollar is the quote currency (EUR/USD, GBP/USD, AUD/USD), one pip on a standard 1.00 lot is $10, on a 0.10 mini lot it is $1, and on a 0.01 micro lot it is $0.10. On other pairs the value changes with the exchange rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Why is the pip value different on USD/JPY or EUR/GBP?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Because profit is paid in the quote currency (the second currency in the pair) and then converted to your account currency. One pip on USD/JPY is 0.01 yen per unit, so its dollar value is 0.01 × 100,000 ÷ the USD/JPY price. At 149.50 that is about $6.69 per standard lot. That is why this calculator asks for the rate."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "How do I calculate pip value for gold (XAU/USD)?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "Gold is quoted in US dollars per ounce, and a standard 1.00 lot is usually 100 ounces. So a $1.00 move in the gold price is worth $100 per lot. Brokers disagree on what they call a 'pip' for gold (often $0.10), so this calculator asks for the price move in dollars, which has no ambiguity. Check your broker's contract specification."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "Does this pip calculator use live exchange rates?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "No. This is a static page with no live price feed. For USD-quoted pairs and metals no rate is needed. For other pairs it starts with a clearly labelled example rate that you can overwrite with the live price from your platform, and it tells you when the example rate is being used."
+          }
+        },
+        {
+          "@type": "Question",
+          "name": "What is the difference between standard, mini and micro lots?",
+          "acceptedAnswer": {
+            "@type": "Answer",
+            "text": "A standard lot is 100,000 units of the base currency (1.00 lot), a mini lot is 10,000 units (0.10 lot) and a micro lot is 1,000 units (0.01 lot). Smaller lots mean a smaller pip value, which lets beginners keep risk per trade small."
+          }
+        }
+      ]
+    }
+  ]
+}
   </script>
-  <link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><circle cx='50' cy='50' r='47' fill='%230a1220'/><circle cx='50' cy='50' r='47' fill='none' stroke='%23c9a227' stroke-width='3'/><polyline points='24,60 40,44 52,54 76,28' fill='none' stroke='%23d4af37' stroke-width='4' stroke-linecap='round' stroke-linejoin='round'/><circle cx='76' cy='28' r='4' fill='%23d4af37'/></svg>">
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,300;9..144,400;9..144,500;9..144,600;9..144,700&family=Inter:wght@400;500;600;700;800&family=IBM+Plex+Mono:wght@400;500;600&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-  <style>
-    * { margin: 0; padding: 0; box-sizing: border-box; }
-    html { scroll-behavior: smooth; }
-
-    /* ══ LIGHT THEME (default) ══ */
-    :root {
-      --accent: #c9a227; --accent-light: #dab94a; --accent-dim: #a9860f;
-      --positive: #2e7d5b; --negative: #b23a48;
-      --bg: #fbf9f4; --bg-alt: #f3eee3; --bg-inset: #ece4d3;
-      --surface: #ffffff; --surface2: #f6f1e6;
-      --border: #e4dcc8; --border-strong: #d2c6a8;
-      --heading: #0a1220; --text: #33394a; --muted: #6b7280;
-      --on-accent: #0a1220;
-      --shadow-color: rgba(10,18,32,0.10);
-      --font-display: 'Fraunces', Georgia, serif;
-      --font-body: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
-      --font-mono: 'IBM Plex Mono', 'Courier New', monospace;
-    }
-    body { font-family: var(--font-body); background: var(--bg); color: var(--text); min-height: 100vh; transition: background 0.25s ease, color 0.25s ease; }
-
-    /* ── SCROLLBAR ── */
-    ::-webkit-scrollbar { width: 6px; }
-    ::-webkit-scrollbar-track { background: var(--bg-alt); }
-    ::-webkit-scrollbar-thumb { background: var(--accent); border-radius: 3px; }
-
-
-    /* ── NAV ── */
-    nav { position: fixed; top: 0; width: 100%; background: color-mix(in srgb, var(--bg) 92%, transparent); backdrop-filter: blur(12px); z-index: 1000; border-bottom: 1px solid var(--border); }
-    .nav-container { max-width: 1400px; margin: 0 auto; display: flex; justify-content: space-between; align-items: center; padding: 15px 30px; gap: 20px; }
-    .logo { font-family: var(--font-display); font-size: 1.25rem; font-weight: 600; color: var(--heading); cursor: pointer; text-decoration: none; white-space: nowrap; letter-spacing: 0.3px; }
-    .logo-mark { display: inline-flex; align-items: center; gap: 10px; }
-    .logo-mark svg { flex-shrink: 0; }
-    .logo-icon-ring { stroke: var(--accent); }
-    .logo-icon-line { stroke: var(--accent); }
-    .logo-icon-dot { fill: var(--accent-light); }
-    .logo-mark span { letter-spacing: 0.4px; }
-    .nav-links { display: flex; gap: 26px; list-style: none; align-items: center; flex: 1; justify-content: center; }
-    .nav-links a { color: var(--text); text-decoration: none; font-weight: 500; font-size: 0.88rem; transition: color 0.3s; letter-spacing: 0.2px; }
-    .nav-links a:hover { color: var(--accent); }
-    .nav-right { display: flex; align-items: center; gap: 14px; }
-    .dropdown { position: relative; }
-    .dropdown-content { display: none; position: absolute; top: 100%; left: 0; background: var(--surface); min-width: 230px; border: 1px solid var(--border-strong); border-radius: 6px; margin-top: 10px; padding: 8px 0; z-index: 200; box-shadow: 0 16px 40px var(--shadow-color); }
-    .dropdown:hover .dropdown-content, .dropdown-content:hover { display: block; }
-    .dropdown-content a { display: flex; align-items: center; gap: 10px; padding: 11px 20px; border-bottom: 1px solid var(--border); color: var(--text); font-size: 0.86rem; }
-    .dropdown-content a i { width: 14px; color: var(--accent); font-size: 0.82rem; }
-    .dropdown-content a:last-child { border-bottom: none; }
-    .dropdown-content a:hover { background: var(--bg-alt); color: var(--accent); }
-    .nav-cta { background: var(--accent); color: var(--on-accent) !important; padding: 10px 22px; border-radius: 6px; font-weight: 700 !important; font-size: 0.82rem !important; letter-spacing: 0.3px; transition: all 0.3s ease !important; cursor: pointer; border: none; white-space: nowrap; }
-    .nav-cta:hover { background: var(--accent-light); transform: translateY(-1px); box-shadow: 0 6px 18px rgba(201,162,39,0.25); color: var(--on-accent) !important; }
-    .mobile-menu-btn { display: none; font-size: 1.4rem; color: var(--accent); cursor: pointer; background: none; border: none; }
-    .mobile-nav { display: none; position: fixed; top: 0; right: -100%; width: 80%; max-width: 380px; height: 100vh; background: var(--bg-alt); z-index: 2000; padding: 80px 30px 30px; transition: right 0.3s ease; overflow-y: auto; border-left: 1px solid var(--border); }
-    .mobile-nav.active { right: 0; }
-    .mobile-nav-close { position: absolute; top: 20px; right: 20px; font-size: 1.8rem; color: var(--accent); cursor: pointer; background: none; border: none; }
-    .mobile-nav-links { list-style: none; }
-    .mobile-nav-links li { margin-bottom: 6px; }
-    .mobile-nav-links > li > a { color: var(--heading); text-decoration: none; font-size: 1rem; font-weight: 600; display: block; padding: 12px 0; border-bottom: 1px solid var(--border); }
-    .mobile-dropdown-toggle { display: flex; justify-content: space-between; align-items: center; cursor: pointer; color: var(--heading); font-size: 1rem; font-weight: 600; padding: 12px 0; border-bottom: 1px solid var(--border); }
-    .mobile-dropdown-content { max-height: 0; overflow: hidden; transition: max-height 0.3s ease; padding-left: 16px; }
-    .mobile-dropdown-content.active { max-height: 400px; }
-    .mobile-dropdown-content a { font-size: 0.92rem; padding: 9px 0; color: var(--muted); display: flex; align-items: center; gap: 10px; text-decoration: none; border-bottom: 1px solid var(--border); }
-    .mobile-dropdown-content a i:first-child { width: 14px; color: var(--accent); font-size: 0.8rem; }
-    .mobile-dropdown-content a:hover { color: var(--accent); }
-    .mobile-nav-cta { display: flex; align-items: center; justify-content: center; gap: 8px; margin-top: 24px; padding: 15px; background: var(--accent); color: var(--on-accent); text-align: center; border-radius: 6px; font-weight: 700; font-size: 0.95rem; text-decoration: none; cursor: pointer; border: none; width: 100%; }
-
-    /* ===== LAYOUT ===== */
-    .container { max-width: 680px; margin: 0 auto; padding: 100px 16px 60px; }
-
-    .header { text-align: center; margin-bottom: 34px; }
-    .header .eyebrow {
-      display: inline-flex; align-items: center; gap: 8px; padding: 7px 18px; border-radius: 30px;
-      border: 1px solid var(--border-strong); background: var(--surface); color: var(--accent-dim);
-      font-size: 0.7rem; font-weight: 600; letter-spacing: 0.6px; margin-bottom: 18px;
-      font-family: var(--font-mono); text-transform: uppercase;
-    }
-    h1 { font-family: var(--font-display); font-weight: 600; font-size: clamp(1.9rem, 5vw, 2.8rem); color: var(--heading); margin-bottom: 10px; line-height: 1.2; letter-spacing: -0.4px; }
-    .subtitle { color: var(--muted); font-size: clamp(0.9rem, 2.5vw, 1.02rem); max-width: 480px; margin: 0 auto; line-height: 1.6; }
-
-    /* ===== CALCULATOR CARD ===== */
-    .calculator-card {
-      background: var(--surface); border-radius: 14px;
-      padding: clamp(22px, 5vw, 38px);
-      border: 1px solid var(--border-strong);
-      box-shadow: 0 20px 50px var(--shadow-color);
-    }
-
-    /* INPUTS ROW */
-    .inputs-row {
-      display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 14px;
-      margin-bottom: 4px;
-    }
-    @media (max-width: 560px) { .inputs-row { grid-template-columns: 1fr 1fr; } }
-    @media (max-width: 380px) { .inputs-row { grid-template-columns: 1fr; } }
-
-    .form-group label {
-      display: block; color: var(--accent); font-weight: 600;
-      margin-bottom: 7px; font-size: 0.7rem; text-transform: uppercase; letter-spacing: 0.6px;
-      font-family: var(--font-mono);
-    }
-    .form-group select, .form-group input {
-      width: 100%; padding: 12px 13px;
-      background: var(--bg-inset); border: 1px solid var(--border);
-      border-radius: 8px; color: var(--heading); font-size: 0.95rem; font-family: var(--font-body);
-      transition: border-color 0.2s, box-shadow 0.2s;
-    }
-    .form-group select:focus, .form-group input:focus {
-      outline: none; border-color: var(--accent);
-      box-shadow: 0 0 0 3px var(--ring-focus, rgba(201,162,39,0.14));
-    }
-    .form-group select option { background: var(--surface); color: var(--heading); }
-
-    /* live indicator */
-    .live-badge {
-      display: inline-flex; align-items: center; gap: 6px;
-      font-size: 0.7rem; font-weight: 600; color: var(--positive);
-      text-transform: uppercase; letter-spacing: 0.6px;
-      margin-bottom: 18px; font-family: var(--font-mono);
-    }
-    .live-dot {
-      width: 7px; height: 7px; border-radius: 50%;
-      background: var(--positive); animation: pulse 1.4s infinite;
-    }
-    @keyframes pulse {
-      0%, 100% { opacity: 1; transform: scale(1); }
-      50% { opacity: 0.4; transform: scale(0.7); }
-    }
-
-    /* ===== RESULTS ===== */
-    .result-section {
-      margin-top: 22px; padding: clamp(22px, 4vw, 34px);
-      background: var(--bg-inset);
-      border-radius: 12px; border: 1px solid var(--border-strong);
-      text-align: center;
-      opacity: 0; transform: translateY(10px);
-      transition: opacity 0.3s ease, transform 0.3s ease;
-    }
-    .result-section.show { opacity: 1; transform: translateY(0); }
-
-    .result-context {
-      font-size: 0.76rem; color: var(--muted); text-transform: uppercase;
-      letter-spacing: 1.2px; margin-bottom: 12px; font-weight: 600; font-family: var(--font-mono);
-    }
-    .result-amount {
-      font-family: var(--font-display); font-size: clamp(2.6rem, 9vw, 4.4rem); font-weight: 600;
-      color: var(--accent); line-height: 1;
-      transition: color 0.2s;
-    }
-    .result-hint {
-      font-size: 0.82rem; color: var(--muted); margin-top: 10px;
-    }
-
-    /* ===== INFO BOX ===== */
-    .info-box {
-      margin-top: 30px; padding: 24px;
-      background: var(--surface2);
-      border-radius: 10px; border: 1px solid var(--border);
-    }
-    .info-box h3 { font-family: var(--font-display); color: var(--heading); margin-bottom: 12px; font-size: 1rem; font-weight: 600; }
-    .info-box p { color: var(--muted); line-height: 1.7; font-size: 0.88rem; margin-bottom: 8px; }
-    .info-box p:last-child { margin-bottom: 0; }
-
-    /* ===== BACK TO TOP ===== */
-    .back-to-top {
-      position: fixed; bottom: 28px; right: 28px;
-      width: 44px; height: 44px;
-      background: var(--accent);
-      border: none; border-radius: 50%; color: var(--on-accent);
-      font-size: 1.05rem; cursor: pointer;
-      opacity: 0; visibility: hidden; transition: all 0.3s ease; z-index: 999;
-      box-shadow: 0 4px 16px var(--shadow-color);
-    }
-    .back-to-top.show { opacity: 1; visibility: visible; }
-    .back-to-top:hover { transform: translateY(-3px); background: var(--accent-light); }
-
-    /* ── BROKERS MODAL ── */
-    #brokersModal { display: none; position: fixed; inset: 0; background: rgba(6,10,16,0.6); z-index: 10000; align-items: center; justify-content: center; }
-    .brokers-inner { background: var(--bg); padding: 40px 36px; border-radius: 12px; max-width: 400px; width: 90%; border: 1px solid var(--border-strong); position: relative; box-shadow: 0 24px 60px var(--shadow-color); text-align: center; }
-    .brokers-close { position: absolute; top: 14px; right: 18px; font-size: 1.7rem; color: var(--muted); background: none; border: none; cursor: pointer; line-height: 1; transition: color 0.2s; }
-    .brokers-close:hover { color: var(--accent); }
-    .brokers-eyebrow { font-size: 0.7rem; color: var(--accent); font-family: var(--font-mono); text-transform: uppercase; letter-spacing: 0.15em; margin-bottom: 10px; }
-    .brokers-title { font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: var(--heading); margin-bottom: 8px; }
-    .brokers-sub { color: var(--muted); font-size: 0.87rem; margin-bottom: 30px; line-height: 1.7; }
-    .broker-options { display: flex; flex-direction: column; gap: 12px; }
-    .broker-btn { padding: 18px 22px; border-radius: 8px; font-weight: 600; font-size: 0.98rem; cursor: pointer; transition: all 0.3s ease; text-decoration: none; display: flex; align-items: center; justify-content: space-between; border: 1px solid var(--border-strong); background: var(--surface); color: var(--heading); }
-    .broker-btn:hover { border-color: var(--accent); transform: translateY(-2px); }
-    .broker-btn-left { text-align: left; }
-    .broker-btn-name { font-family: var(--font-display); font-size: 1.05rem; font-weight: 600; display: block; color: var(--accent); }
-    .broker-btn-note { font-size: 0.72rem; font-weight: 500; color: var(--muted); }
-    .broker-btn-icon { font-size: 1.1rem; color: var(--accent); }
-    .brokers-disclaimer { margin-top: 20px; font-size: 0.75rem; color: var(--muted); line-height: 1.6; }
-
-    /* ── FOOTER ── */
-    footer { background: var(--bg); padding: 64px 20px 36px; border-top: 1px solid var(--border); margin-top: 60px; }
-    .footer-content { max-width: 1200px; margin: 0 auto; }
-    .footer-top { display: grid; grid-template-columns: 2fr 1fr 1fr 1fr 1fr; gap: 40px; margin-bottom: 50px; }
-    .footer-brand h3 { font-family: var(--font-display); color: var(--heading); font-size: 1.35rem; margin-bottom: 12px; font-weight: 600; }
-    .footer-brand p { color: var(--muted); font-size: 0.88rem; line-height: 1.75; max-width: 280px; margin-bottom: 20px; }
-    .footer-social { display: flex; gap: 10px; flex-wrap: wrap; }
-    .social-link { width: 40px; height: 40px; background: var(--surface); border-radius: 50%; display: flex; align-items: center; justify-content: center; font-size: 1rem; transition: all 0.3s ease; text-decoration: none; color: var(--accent); border: 1px solid var(--border); }
-    .social-link:hover { background: var(--accent); color: var(--on-accent); border-color: var(--accent); }
-    .footer-col h4 { font-family: var(--font-mono); color: var(--muted); margin-bottom: 16px; font-size: 0.76rem; text-transform: uppercase; letter-spacing: 1.5px; font-weight: 500; }
-    .footer-col a { display: block; color: var(--text); margin: 8px 0; text-decoration: none; font-size: 0.88rem; transition: color 0.3s; overflow-wrap: anywhere; }
-    .footer-col a:hover { color: var(--accent); }
-    .footer-col p { color: var(--text); font-size: 0.88rem; margin: 8px 0; overflow-wrap: anywhere; }
-    .footer-bottom { text-align: center; color: var(--muted); padding-top: 26px; border-top: 1px solid var(--border); font-size: 0.82rem; font-family: var(--font-mono); }
-
-    /* ── MINIMUM TOUCH TARGET SIZE (44px) ── */
-    .broker-btn, .nav-cta, .mobile-nav-cta { min-height: 44px; }
-    .social-link { min-width: 40px; min-height: 40px; }
-
-    /* ── RESPONSIVE ── */
-    @media (max-width: 1024px) {
-      .footer-top { grid-template-columns: 1fr 1fr; gap: 30px; }
-    }
-    @media (max-width: 968px) {
-      .nav-links { display: none; }
-      .mobile-menu-btn { display: block; }
-      .mobile-nav { display: block; }
-      .footer-brand { grid-column: 1 / -1; }
-    }
-    @media (max-width: 768px) {
-      .container { padding: 90px 16px 48px; }
-    }
-    @media (max-width: 640px) {
-      .nav-container { padding: 13px 16px; }
-      .logo { font-size: 0.95rem; }
-      footer { padding: 44px 16px 30px; }
-      .footer-top { grid-template-columns: 1fr 1fr; gap: 22px; margin-bottom: 30px; }
-      .footer-brand { grid-column: 1 / -1; }
-      .back-to-top { bottom: 20px; right: 20px; width: 42px; height: 42px; font-size: 1rem; }
-    }
-    @media (max-width: 400px) {
-      .brokers-inner { padding: 30px 20px; }
-    }
   
-    /* ── Broker / channel CTAs ── */
-    .broker-btn.tgdm { background: transparent; border: 1px dashed var(--border-strong); }
-    .cta-card { margin: 30px 0 0; padding: 26px 24px; border-radius: 14px; border: 1px solid var(--border-strong); background: linear-gradient(180deg, var(--surface2), var(--surface)); text-align: center; }
-    .cta-eyebrow { font-family: var(--font-mono); font-size: 0.68rem; letter-spacing: 0.14em; text-transform: uppercase; color: var(--accent); margin-bottom: 8px; font-weight: 600; }
-    .cta-title { font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; color: var(--heading); margin-bottom: 8px; line-height: 1.3; }
-    .cta-text { color: var(--muted); font-size: 0.9rem; line-height: 1.7; max-width: 520px; margin: 0 auto 18px; }
-    .cta-plan { font-family: var(--font-mono); font-size: 0.8rem; color: var(--heading); margin: -6px auto 16px; }
-    .cta-btns { display: flex; flex-wrap: wrap; gap: 10px; justify-content: center; }
-    .cta-b { display: inline-flex; align-items: center; gap: 8px; padding: 11px 20px; border-radius: 8px; font-weight: 700; font-size: 0.85rem; text-decoration: none; border: 1px solid var(--border-strong); background: var(--surface); color: var(--heading); cursor: pointer; transition: all 0.25s; min-height: 44px; }
-    .cta-b:hover { transform: translateY(-2px); border-color: var(--accent); }
-    .cta-b.primary { background: var(--accent); border-color: var(--accent); color: var(--on-accent); }
-    .cta-note { margin-top: 14px; font-size: 0.72rem; color: var(--muted); line-height: 1.5; }
-  </style>
+
+<meta name="color-scheme" content="light dark">
+<meta name="theme-color" content="#fbf9f4">
+<link rel="icon" type="image/svg+xml" href="/favicon.svg">
+<link rel="apple-touch-icon" href="/apple-touch-icon.png">
+<link rel="preload" href="/assets/fonts/inter-latin-wght-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="/assets/fonts/fraunces-latin-opsz-normal.woff2" as="font" type="font/woff2" crossorigin>
+<script src="/assets/theme-boot.js"></script>
+<link rel="stylesheet" href="/assets/site.css">
+<link rel="stylesheet" href="/assets/fa.css">
+<link rel="stylesheet" href="/assets/css/pip-calculator.css">
+<script src="/assets/site.js" defer></script>
+<script src="/assets/js/pip-calculator.js" defer></script>
 </head>
 <body>
 
-  <!-- ══ NAV ══ -->
-  <nav>
+  
+  <a class="skip-link" href="#main">Skip to main content</a>
+  <nav aria-label="Main">
     <div class="nav-container">
-      <a href="index.html" class="logo logo-mark">
-        <svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true">
-          <circle class="logo-icon-ring" cx="50" cy="50" r="46" fill="none" stroke-width="3"/>
-          <polyline class="logo-icon-line" points="26,58 42,42 54,52 78,26" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/>
-          <circle class="logo-icon-dot" cx="78" cy="26" r="4.5"/>
-        </svg>
+      <a href="/" class="logo logo-mark" aria-label="WorldBankFx — home">
+        <svg width="24" height="24" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><circle class="logo-icon-ring" cx="50" cy="50" r="46" fill="none" stroke-width="3"/><polyline class="logo-icon-line" points="26,58 42,42 54,52 78,26" fill="none" stroke-width="5" stroke-linecap="round" stroke-linejoin="round"/><circle class="logo-icon-dot" cx="78" cy="26" r="4.5"/></svg>
         <span>WorldBankFx</span>
       </a>
       <ul class="nav-links">
-        <li><a href="index.html#home">Home</a></li>
-        <li class="dropdown">
-          <a href="index.html#services">Offers ▾</a>
+        <li><a href="/">Home</a></li>
+        <li><a href="/forex-course">Free Forex Course</a></li>
+        <li class="dropdown is-active">
+          <a href="/#tools">Tools ▾</a>
           <div class="dropdown-content">
-            <a href="pricing.html"><i class="fas fa-book-bookmark"></i> TradeMate Journal</a>
-            <a href="forex-course.html"><i class="fas fa-chart-line"></i> Free Forex Course</a>
-            <a href="index.html#buy-playbook"><i class="fas fa-scroll"></i> Trading Playbook PDF</a>
-            <a href="https://t.me/+ixOl-P_YUW1iZTI0" target="_blank" rel="noopener noreferrer"><i class="fas fa-lock"></i> Trade Daily with Me</a>
+            <a href="/pip-calculator" aria-current="page"><i class="fas fa-calculator" aria-hidden="true"></i> Pip Calculator</a>
+            <a href="/risk-calculator"><i class="fas fa-scale-balanced" aria-hidden="true"></i> Risk Calculator</a>
+            <a href="/trading-growth-calculator"><i class="fas fa-chart-line" aria-hidden="true"></i> Growth Calculator</a>
           </div>
         </li>
         <li class="dropdown">
-          <a href="index.html#tools">Tools ▾</a>
+          <a href="/#games">Games ▾</a>
           <div class="dropdown-content">
-            <a href="pip-calculator.html"><i class="fas fa-calculator"></i> Pip Calculator</a>
-            <a href="risk-calculator.html"><i class="fas fa-scale-balanced"></i> Risk Calculator</a>
-            <a href="trading-growth-calculator.html"><i class="fas fa-chart-line"></i> Growth Calculator</a>
+            <a href="/patience-test"><i class="fas fa-hourglass-half" aria-hidden="true"></i> Patience Test</a>
+            <a href="/revenge-breaker"><i class="fas fa-ban" aria-hidden="true"></i> Revenge Breaker</a>
           </div>
         </li>
-        <li class="dropdown">
-          <a href="index.html#games">Games ▾</a>
-          <div class="dropdown-content">
-            <a href="patience-test.html"><i class="fas fa-hourglass-half"></i> Patience Test</a>
-            <a href="revenge-breaker.html"><i class="fas fa-dice"></i> Probability Revealer</a>
-          </div>
-        </li>
-        <li><a href="forex-course.html">Fx Course</a></li>
-        <li><a href="pricing.html">TradeMate</a></li>
-        <li><a href="contact.html">Contact</a></li>
+        <li><a href="/pricing">TradeMate Journal</a></li>
+        <li><a href="/#buy-playbook">Trading Playbook</a></li>
+        <li><a href="/contact">Contact</a></li>
       </ul>
       <div class="nav-right">
-        <button class="nav-cta" onclick="openBrokers()">Our Brokers</button>
-        <button class="mobile-menu-btn" onclick="toggleMobileMenu()"><i class="fas fa-bars"></i></button>
+        <button type="button" class="theme-toggle" onclick="toggleTheme()" aria-label="Switch to dark mode" aria-pressed="false"><i class="fas fa-moon" aria-hidden="true"></i><i class="fas fa-sun" aria-hidden="true"></i></button>
+        <button type="button" class="nav-cta" onclick="openBrokers()"><span class="nav-cta-long">Our </span>Brokers</button>
+        <button type="button" class="mobile-menu-btn" onclick="toggleMobileMenu()" aria-label="Open menu" aria-expanded="false" aria-controls="mobileNav"><i class="fas fa-bars" aria-hidden="true"></i></button>
       </div>
     </div>
   </nav>
 
-  <!-- ══ MOBILE NAV ══ -->
-  <div class="mobile-nav" id="mobileNav">
-    <button class="mobile-nav-close" onclick="toggleMobileMenu()"><i class="fas fa-times"></i></button>
+  <div class="mobile-nav-backdrop"></div>
+  <div class="mobile-nav" id="mobileNav" aria-hidden="true">
+    <button type="button" class="mobile-nav-close" onclick="toggleMobileMenu(false)" aria-label="Close menu"><i class="fas fa-times" aria-hidden="true"></i></button>
     <ul class="mobile-nav-links">
-      <li><a href="index.html#home" onclick="toggleMobileMenu()">Home</a></li>
+      <li><a href="/">Home</a></li>
+      <li><a href="/forex-course">Free Forex Course</a></li>
       <li>
-        <div class="mobile-dropdown-toggle" onclick="toggleMobileDropdown(this)"><span>Offers</span><i class="fas fa-chevron-down"></i></div>
+        <button type="button" class="mobile-dropdown-toggle" aria-expanded="false" onclick="toggleMobileDropdown(this)"><span>Tools</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
         <div class="mobile-dropdown-content">
-          <a href="pricing.html" onclick="toggleMobileMenu()"><i class="fas fa-book-bookmark"></i> TradeMate Journal</a>
-          <a href="forex-course.html" onclick="toggleMobileMenu()"><i class="fas fa-chart-line"></i> Free Forex Course</a>
-          <a href="index.html#buy-playbook" onclick="toggleMobileMenu()"><i class="fas fa-scroll"></i> Trading Playbook PDF</a>
-          <a href="https://t.me/+ixOl-P_YUW1iZTI0" target="_blank" rel="noopener noreferrer" onclick="toggleMobileMenu()"><i class="fas fa-lock"></i> Trade Daily with Me</a>
+            <a href="/pip-calculator" aria-current="page"><i class="fas fa-calculator" aria-hidden="true"></i> Pip Calculator</a>
+            <a href="/risk-calculator"><i class="fas fa-scale-balanced" aria-hidden="true"></i> Risk Calculator</a>
+            <a href="/trading-growth-calculator"><i class="fas fa-chart-line" aria-hidden="true"></i> Growth Calculator</a>
         </div>
       </li>
       <li>
-        <div class="mobile-dropdown-toggle" onclick="toggleMobileDropdown(this)"><span>Tools</span><i class="fas fa-chevron-down"></i></div>
+        <button type="button" class="mobile-dropdown-toggle" aria-expanded="false" onclick="toggleMobileDropdown(this)"><span>Games</span><i class="fas fa-chevron-down" aria-hidden="true"></i></button>
         <div class="mobile-dropdown-content">
-          <a href="pip-calculator.html" onclick="toggleMobileMenu()"><i class="fas fa-calculator"></i> Pip Calculator</a>
-          <a href="risk-calculator.html" onclick="toggleMobileMenu()"><i class="fas fa-scale-balanced"></i> Risk Calculator</a>
-          <a href="trading-growth-calculator.html" onclick="toggleMobileMenu()"><i class="fas fa-chart-line"></i> Growth Calculator</a>
+            <a href="/patience-test"><i class="fas fa-hourglass-half" aria-hidden="true"></i> Patience Test</a>
+            <a href="/revenge-breaker"><i class="fas fa-ban" aria-hidden="true"></i> Revenge Breaker</a>
         </div>
       </li>
-      <li>
-        <div class="mobile-dropdown-toggle" onclick="toggleMobileDropdown(this)"><span>Games</span><i class="fas fa-chevron-down"></i></div>
-        <div class="mobile-dropdown-content">
-          <a href="patience-test.html" onclick="toggleMobileMenu()"><i class="fas fa-hourglass-half"></i> Patience Test</a>
-          <a href="revenge-breaker.html" onclick="toggleMobileMenu()"><i class="fas fa-dice"></i> Probability Revealer</a>
-        </div>
-      </li>
-      <li><a href="forex-course.html" onclick="toggleMobileMenu()">Fx Course</a></li>
-      <li><a href="pricing.html" onclick="toggleMobileMenu()">TradeMate Journal</a></li>
-      <li><a href="contact.html" onclick="toggleMobileMenu()">Contact</a></li>
-      <button class="mobile-nav-cta" onclick="toggleMobileMenu(); openBrokers()"><i class="fas fa-building-columns"></i> Our Brokers</button>
+      <li><a href="/pricing">TradeMate Journal</a></li>
+      <li><a href="/#buy-playbook">Trading Playbook</a></li>
+      <li><a href="/contact">Contact</a></li>
     </ul>
+    <div class="mobile-nav-cta">
+      <button type="button" class="nav-cta" onclick="toggleMobileMenu(false); openBrokers()"><i class="fas fa-building-columns" aria-hidden="true"></i> Our Brokers</button>
+      <button type="button" class="sx-btn sx-btn--ghost sx-btn--block" onclick="toggleTheme()"><i class="fas fa-moon" aria-hidden="true"></i> Dark / light mode</button>
+    </div>
   </div>
 
-<!-- MAIN -->
-<div class="container">
-  <div class="header">
-    <div class="eyebrow"><i class="fas fa-calculator"></i> Free Trading Tool</div>
-    <h1>Pip Calculator</h1>
-    <p class="subtitle">Select your pair, type your lots and pips — see your profit or loss instantly.</p>
-  </div>
+  <main id="main">
+<div class="sx-container calc-page">
+  <nav class="sx-crumbs" aria-label="Breadcrumb"><ol><li><a href="/">Home</a></li><li aria-current="page">Pip Calculator</li></ol></nav>
 
-  <div class="calculator-card">
+  <header class="calc-head">
+    <span class="sx-eyebrow"><i class="fas fa-calculator" aria-hidden="true"></i> Free Trading Tools</span>
+    <h1>Forex Pip Calculator</h1>
+    <p class="sx-lead">Choose your pair, type your lots and pips, and see your profit or loss and pip value instantly. Free, no sign-up.</p>
+  </header>
 
-    <div class="live-badge"><div class="live-dot"></div> Live — updates as you type</div>
+  <div class="calc-grid">
+    <form class="calc-form sx-card" id="calcForm" novalidate autocomplete="off" aria-label="Pip calculator inputs">
+      <div class="calc-chips" role="group" aria-label="Quick examples">
+        <span class="calc-chips-label">Try an example</span>
+        <button type="button" class="sx-chip calc-chip" data-pair="EURUSD" data-lots="0.10" data-pips="25">EUR/USD 0.10 lot</button>
+        <button type="button" class="sx-chip calc-chip" data-pair="XAUUSD" data-lots="0.10" data-pips="5">Gold $5 move</button>
+        <button type="button" class="sx-chip calc-chip" data-pair="USDJPY" data-lots="0.50" data-pips="30">USD/JPY 30 pips</button>
+        <button type="button" class="sx-chip calc-chip" data-pair="GBPJPY" data-lots="0.20" data-pips="40">GBP/JPY 40 pips</button>
+      </div>
 
-    <!-- INPUTS -->
-    <div class="inputs-row">
-      <div class="form-group">
-        <label>Pair</label>
-        <select id="currencyPair" onchange="calculateLive()">
-          <optgroup label="── Majors ──">
+      <div class="calc-fields">
+        <div class="sx-field calc-span2">
+          <label for="pair">Currency pair or instrument</label>
+          <select class="sx-select" id="pair" name="pair" aria-describedby="pairHint">
+          <optgroup label="Majors">
             <option value="EURUSD">EUR/USD</option>
             <option value="GBPUSD">GBP/USD</option>
             <option value="USDJPY">USD/JPY</option>
@@ -421,19 +256,22 @@
             <option value="USDCAD">USD/CAD</option>
             <option value="NZDUSD">NZD/USD</option>
           </optgroup>
-          <optgroup label="── Crosses ──">
+          <optgroup label="Crosses">
             <option value="EURGBP">EUR/GBP</option>
             <option value="EURJPY">EUR/JPY</option>
             <option value="GBPJPY">GBP/JPY</option>
             <option value="AUDJPY">AUD/JPY</option>
             <option value="CADJPY">CAD/JPY</option>
             <option value="CHFJPY">CHF/JPY</option>
+            <option value="NZDJPY">NZD/JPY</option>
             <option value="EURAUD">EUR/AUD</option>
             <option value="EURCHF">EUR/CHF</option>
             <option value="GBPAUD">GBP/AUD</option>
             <option value="GBPCAD">GBP/CAD</option>
+            <option value="GBPCHF">GBP/CHF</option>
+            <option value="AUDNZD">AUD/NZD</option>
           </optgroup>
-          <optgroup label="── Exotics ──">
+          <optgroup label="Exotics">
             <option value="USDZAR">USD/ZAR</option>
             <option value="USDTRY">USD/TRY</option>
             <option value="USDMXN">USD/MXN</option>
@@ -441,34 +279,75 @@
             <option value="USDNOK">USD/NOK</option>
             <option value="USDSGD">USD/SGD</option>
           </optgroup>
-          <optgroup label="── Metals & Crypto ──">
-            <option value="XAUUSD">XAU/USD — Gold</option>
-            <option value="XAGUSD">XAG/USD — Silver</option>
-            <option value="BTCUSD">BTC/USD — Bitcoin</option>
-            <option value="ETHUSD">ETH/USD — Ethereum</option>
+          <optgroup label="Metals &amp; crypto">
+            <option value="XAUUSD">XAU/USD (Gold)</option>
+            <option value="XAGUSD">XAG/USD (Silver)</option>
+            <option value="BTCUSD">BTC/USD (Bitcoin)</option>
+            <option value="ETHUSD">ETH/USD (Ethereum)</option>
           </optgroup>
-        </select>
+          </select>
+          <div class="sx-hint" id="pairHint"></div>
+        </div>
+
+        <div class="sx-field">
+          <label for="lots">Lot size (lots)</label>
+          <input class="sx-input" type="text" id="lots" name="lots" inputmode="decimal" autocomplete="off" value="0.10" placeholder="e.g. 0.10" aria-describedby="lotsHint lotsErr">
+          <div class="sx-hint" id="lotsHint">1.00 = 100,000 units</div>
+          <div class="sx-error" id="lotsErr"></div>
+        </div>
+
+        <div class="sx-field">
+          <label for="pips" id="pipsLabel">Distance (pips)</label>
+          <input class="sx-input" type="text" id="pips" name="pips" inputmode="decimal" autocomplete="off" value="25" placeholder="e.g. 25" aria-describedby="pipsHint pipsErr">
+          <div class="sx-hint" id="pipsHint">Your stop, target or the move in pips</div>
+          <div class="sx-error" id="pipsErr"></div>
+        </div>
+
+        <div class="sx-field calc-span2" id="lotPresets">
+          <span class="sx-hint">Lot size shortcuts</span>
+          <div class="calc-seg" role="group" aria-label="Lot size shortcuts">
+            <button type="button" data-lot="1" aria-pressed="false">Standard 1.00</button>
+            <button type="button" data-lot="0.1" aria-pressed="true">Mini 0.10</button>
+            <button type="button" data-lot="0.01" aria-pressed="false">Micro 0.01</button>
+          </div>
+        </div>
+
+        <div class="sx-field calc-span2" id="rateField" hidden>
+          <label for="rate" id="rateLabel">USD/JPY rate</label>
+          <input class="sx-input" type="text" id="rate" name="rate" inputmode="decimal" autocomplete="off" value="" aria-describedby="rateHint rateErr">
+          <div class="sx-hint" id="rateHint"></div>
+          <div class="sx-error" id="rateErr"></div>
+        </div>
       </div>
-      <div class="form-group">
-        <label>Lot Size</label>
-        <input type="number" id="lotSize" step="0.01" min="0.01" value="1.00" placeholder="e.g. 0.10" oninput="calculateLive()">
+
+      <div class="calc-form-actions">
+        <button type="button" class="sx-btn sx-btn--ghost sx-btn--sm" id="resetBtn"><i class="fas fa-rotate-left" aria-hidden="true"></i> Reset</button>
+        <span class="calc-live">Live: updates as you type</span>
       </div>
-      <div class="form-group">
-        <label id="pipsLabel">Pips</label>
-        <input type="number" id="pipsInput" step="0.01" min="0.01" value="100" placeholder="e.g. 10.05" oninput="calculateLive()">
+    </form>
+
+    <div class="calc-main">
+      <div class="calc-result" id="result" role="status" aria-live="polite" aria-atomic="true">
+        <div class="calc-result-label" id="resLabel">Profit or loss on this move</div>
+        <div class="calc-result-value" id="resValue">$25.00</div>
+        <div class="calc-result-ctx" id="resCtx">0.10 lot · 25 pips · EUR/USD</div>
+        <div class="calc-msg" id="resMsg"></div>
       </div>
     </div>
 
-    <!-- RESULT -->
-    <div id="resultSection" class="result-section">
-      <div class="result-context" id="resultContext">1 lot · 100 pips · EUR/USD</div>
-      <div class="result-amount" id="resultAmount">$1,000.00</div>
-      <div class="result-hint" id="resultHint">profit / loss on this move</div>
-    </div>
+    <dl class="calc-stats" id="stats">
+      <div class="calc-stat"><dt id="stPipLbl">Pip value (this trade)</dt><dd id="stPip">$1.00<small>per pip</small></dd></div>
+      <div class="calc-stat"><dt>Pip value per 1.00 lot</dt><dd id="stLot">$10.00</dd></div>
+      <div class="calc-stat"><dt>Position size</dt><dd id="stUnits">10,000 EUR</dd></div>
+      <div class="calc-stat"><dt>Rate used</dt><dd id="stRate">Not needed<small>USD is the quote currency</small></dd></div>
+      <div class="calc-out-actions">
+        <button type="button" class="sx-btn sx-btn--primary sx-btn--sm" id="copyBtn"><i class="fas fa-copy" aria-hidden="true"></i> Copy result</button>
+        <button type="button" class="sx-btn sx-btn--ghost sx-btn--sm" id="shareBtn"><i class="fas fa-share-nodes" aria-hidden="true"></i> Share</button>
+      </div>
+    </dl>
+  </div>
 
-  </div><!-- end calculator-card -->
-
-
+  <div class="sx-cta-gap">
   <!-- ══ BROKER / CHANNEL CTA ══ -->
   <div class="cta-card">
     <div class="cta-eyebrow">Put your numbers to work</div>
@@ -482,90 +361,138 @@
     </div>
     <p class="cta-note">Affiliate links: I may earn a commission if you sign up, at no extra cost to you. Trading carries a high risk of loss. Educational content only, not financial advice.</p>
   </div>
-
-  <div class="info-box">
-    <h3>How to use this calculator</h3>
-    <p>Select your pair, enter your lot size and the number of pips your trade moved (or your stop / target distance) — the dollar value shows instantly.</p>
-    <p>On Gold (XAU/USD), "pips" means the number of whole dollar moves. So if gold moves from $2,000 to $2,100, that's 100 pips. At 1 lot that's $10,000.</p>
   </div>
+
+  <section class="calc-section" aria-labelledby="about-h">
+    <h2 class="sx-h2" id="about-h">About this pip calculator</h2>
+    <div class="sx-prose"><p>A pip is the smallest standard price step in forex, and knowing what it is worth in money is the first step of managing risk. This free forex pip calculator gives you the pip value and the profit or loss for any currency pair, plus gold, silver, Bitcoin and Ethereum. Pick the instrument, type your lot size and the number of pips, and the answer updates as you type. For pairs where the US dollar is not the quote currency, the pip value depends on an exchange rate, so the calculator asks you for it instead of quietly guessing: it starts with an example rate that you should replace with the live price from your trading platform. I built it for beginners who want to know exactly what a move costs before they press buy or sell. Once you know your pip value, use the <a href="/risk-calculator">Forex Risk Calculator</a> to turn it into a position size that fits your account.</p></div>
+  </section>
+
+  <section class="calc-section" aria-labelledby="how-h">
+    <h2 class="sx-h2" id="how-h">How it&rsquo;s calculated</h2>
+    <div class="sx-prose">
+      <p>Every number on this page comes from two short formulas. The first gives the value of one pip for one standard lot, in US dollars. The second scales it to your trade.</p>
+      <div class="sx-formula">Pip value per lot (USD) = pip size × contract size × USD value of 1 quote-currency unit<br>Profit or loss (USD) = pip value per lot × lots × pips</div>
+      <p><strong>Worked example (the calculator&rsquo;s starting values).</strong> EUR/USD, 0.10 lot, 25 pips. The quote currency is already USD, so the conversion factor is 1.</p>
+      <div class="sx-formula">0.0001 × 100,000 × 1 = $10.00 per pip per 1.00 lot<br>$10.00 × 0.10 lot = $1.00 per pip<br>$1.00 × 25 pips = $25.00</div>
+      <p><strong>Example with a conversion rate.</strong> USD/JPY at an example price of 149.50, 1.00 lot: 0.01 × 100,000 ÷ 149.50 = about $6.69 per pip. Use the live price from your platform for real planning. These are examples only, not predictions.</p>
+    </div>
+    <div class="sx-table-wrap"><table class="sx-table">
+      <thead><tr><th>Instrument</th><th>Pip / move unit</th><th>1.00 lot is</th><th>Value of one unit, 1.00 lot</th></tr></thead>
+      <tbody>
+        <tr><td>Most pairs (EUR/USD, GBP/CHF&hellip;)</td><td>0.0001</td><td>100,000 base units</td><td>$10 on USD-quoted pairs; otherwise depends on the rate</td></tr>
+        <tr><td>Yen pairs (USD/JPY, GBP/JPY&hellip;)</td><td>0.01</td><td>100,000 base units</td><td>1,000 yen, converted to USD</td></tr>
+        <tr><td>Gold (XAU/USD)</td><td>$1.00 price move</td><td>100 oz</td><td>$100</td></tr>
+        <tr><td>Silver (XAG/USD)</td><td>$1.00 price move</td><td>5,000 oz</td><td>$5,000</td></tr>
+        <tr><td>Bitcoin, Ethereum</td><td>$1.00 price move</td><td>1 coin</td><td>$1</td></tr>
+      </tbody></table></div>
+    <div class="sx-callout" role="note" id="assumptions"><strong>Assumptions.</strong> Results are in US dollars, so your account is assumed to be in USD. For pairs whose quote currency is not USD, the dollar value comes from the rate field; its default is an <em>example</em> price, not a live quote. Contract sizes (100,000 units for FX, 100 oz gold, 5,000 oz silver, 1 coin for crypto) are common MT4/MT5 defaults and some brokers differ, so check your contract specification. Spread, commission, swap and slippage are not included.</div>
+  </section>
+
+  <section class="calc-section" aria-labelledby="risk-h">
+    <h2 class="sx-h2" id="risk-h">Risk note</h2>
+    <div class="sx-callout sx-callout--warn" role="note"><strong>Forex and CFD trading carries a high risk of loss.</strong> A pip value is arithmetic, not a forecast: it tells you what a move is worth, not whether a trade will work. Larger lot sizes multiply losses as fast as gains. Educational content only, not financial advice.</div>
+  </section>
+
+  <section class="calc-section" aria-labelledby="faq-h">
+    <h2 class="sx-h2" id="faq-h">Pip calculator FAQ</h2>
+<div class="sx-faq">
+  <details><summary>What is a pip in forex?</summary><div class="sx-faq-a">A pip is the standard unit used to measure a price move. On most pairs, such as EUR/USD, one pip is 0.0001. On pairs quoted in Japanese yen, such as USD/JPY, one pip is 0.01. If EUR/USD moves from 1.0850 to 1.0875, it has moved 25 pips.</div></details>
+  <details><summary>How much is one pip worth?</summary><div class="sx-faq-a">It depends on the pair, your lot size and the exchange rate. On pairs where the US dollar is the quote currency (EUR/USD, GBP/USD, AUD/USD), one pip on a standard 1.00 lot is $10, on a 0.10 mini lot it is $1, and on a 0.01 micro lot it is $0.10. On other pairs the value changes with the exchange rate.</div></details>
+  <details><summary>Why is the pip value different on USD/JPY or EUR/GBP?</summary><div class="sx-faq-a">Because profit is paid in the quote currency (the second currency in the pair) and then converted to your account currency. One pip on USD/JPY is 0.01 yen per unit, so its dollar value is 0.01 × 100,000 ÷ the USD/JPY price. At 149.50 that is about $6.69 per standard lot. That is why this calculator asks for the rate.</div></details>
+  <details><summary>How do I calculate pip value for gold (XAU/USD)?</summary><div class="sx-faq-a">Gold is quoted in US dollars per ounce, and a standard 1.00 lot is usually 100 ounces. So a $1.00 move in the gold price is worth $100 per lot. Brokers disagree on what they call a 'pip' for gold (often $0.10), so this calculator asks for the price move in dollars, which has no ambiguity. Check your broker's contract specification.</div></details>
+  <details><summary>Does this pip calculator use live exchange rates?</summary><div class="sx-faq-a">No. This is a static page with no live price feed. For USD-quoted pairs and metals no rate is needed. For other pairs it starts with a clearly labelled example rate that you can overwrite with the live price from your platform, and it tells you when the example rate is being used.</div></details>
+  <details><summary>What is the difference between standard, mini and micro lots?</summary><div class="sx-faq-a">A standard lot is 100,000 units of the base currency (1.00 lot), a mini lot is 10,000 units (0.10 lot) and a micro lot is 1,000 units (0.01 lot). Smaller lots mean a smaller pip value, which lets beginners keep risk per trade small.</div></details>
 </div>
+  </section>
 
-<!-- FOOTER -->
-<footer>
-  <div class="footer-content">
-    <div class="footer-top">
-      <div class="footer-brand">
-        <h3>WorldBankFx</h3>
-        <p>Empowering traders with knowledge, tools, and live daily trading. Your journey to financial freedom starts here.</p>
-        <div class="footer-social">
-          <a href="https://www.instagram.com/worldbank_fx/" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-instagram"></i></a>
-          <a href="https://www.youtube.com/@TheWorldBankProfessor" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-youtube"></i></a>
-          <a href="https://www.tiktok.com/@worldbank_fx" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-tiktok"></i></a>
-          <a href="https://x.com/worldbank_fx" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-twitter"></i></a>
-          <a href="https://t.me/+ixOl-P_YUW1iZTI0" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-telegram"></i></a>
-          <a href="https://wa.me/256783354348" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-whatsapp"></i></a>
-          <a href="https://www.facebook.com/TheDig1talProfessor" target="_blank" rel="noopener noreferrer" class="social-link"><i class="fab fa-facebook"></i></a>
+  <section class="calc-section" aria-labelledby="rel-h">
+    <h2 class="sx-h2" id="rel-h">Keep going</h2>
+<div class="sx-related">
+  <a class="sx-card" href="/risk-calculator"><i class="fas fa-scale-balanced" aria-hidden="true"></i><strong>Forex Risk Calculator</strong><span>Turn your pip value into a position size that risks only what you choose.</span></a>
+  <a class="sx-card" href="/trading-growth-calculator"><i class="fas fa-chart-line" aria-hidden="true"></i><strong>Trading Growth Calculator</strong><span>See what risk, reward and win rate do to an account over many trades.</span></a>
+  <a class="sx-card" href="/forex-course"><i class="fas fa-graduation-cap" aria-hidden="true"></i><strong>Free Forex Course</strong><span>Start from zero with my free course: 3 levels, 120+ lessons.</span></a>
+  <a class="sx-card" href="/revenge-breaker"><i class="fas fa-ban" aria-hidden="true"></i><strong>Revenge Breaker</strong><span>A short game that trains you to stop chasing losses.</span></a>
+  <a class="sx-card" href="/patience-test"><i class="fas fa-hourglass-half" aria-hidden="true"></i><strong>Patience Test</strong><span>Can you wait for a setup? Find out in a few minutes.</span></a>
+</div>
+  </section>
+</div>
+  </main>
+
+  <footer>
+    <div class="footer-content">
+      <div class="footer-top">
+        <div class="footer-brand">
+          <h3>WorldBankFx</h3>
+          <p>Free forex education, honest trading tools and live daily trading with a mentor who trades what he teaches.</p>
+          <div class="footer-social">
+            <a href="https://www.instagram.com/worldbank_fx/" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Instagram"><i class="fab fa-instagram" aria-hidden="true"></i></a>
+            <a href="https://www.youtube.com/@TheWorldBankProfessor" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="YouTube"><i class="fab fa-youtube" aria-hidden="true"></i></a>
+            <a href="https://www.tiktok.com/@worldbank_fx" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="TikTok"><i class="fab fa-tiktok" aria-hidden="true"></i></a>
+            <a href="https://x.com/worldbank_fx" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="X (Twitter)"><i class="fab fa-twitter" aria-hidden="true"></i></a>
+            <a href="https://t.me/+ixOl-P_YUW1iZTI0" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Telegram"><i class="fab fa-telegram" aria-hidden="true"></i></a>
+            <a href="https://wa.me/256783354348" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="WhatsApp"><i class="fab fa-whatsapp" aria-hidden="true"></i></a>
+            <a href="https://www.facebook.com/TheDig1talProfessor" target="_blank" rel="noopener noreferrer" class="social-link" aria-label="Facebook"><i class="fab fa-facebook" aria-hidden="true"></i></a>
+          </div>
+        </div>
+        <div class="footer-col">
+          <h4>Learn</h4>
+          <a href="/forex-course">Free Forex Course</a>
+          <a href="/#buy-playbook">Trading Playbook</a>
+          <a href="/pricing">TradeMate Journal</a>
+          <a href="https://t.me/+ixOl-P_YUW1iZTI0" target="_blank" rel="noopener noreferrer">Trade Daily with Me</a>
+        </div>
+        <div class="footer-col">
+          <h4>Tools</h4>
+          <a href="/pip-calculator">Pip Calculator</a>
+          <a href="/risk-calculator">Risk Calculator</a>
+          <a href="/trading-growth-calculator">Growth Calculator</a>
+        </div>
+        <div class="footer-col">
+          <h4>Games</h4>
+          <a href="/patience-test">Patience Test</a>
+          <a href="/revenge-breaker">Revenge Breaker</a>
+        </div>
+        <div class="footer-col">
+          <h4>Contact</h4>
+          <a href="/contact">Contact page</a>
+          <a href="https://t.me/+ixOl-P_YUW1iZTI0" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <a href="https://wa.me/256783354348" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a href="mailto:unlimited.worldbankfx@gmail.com">unlimited.worldbankfx@gmail.com</a>
+          <p>+256 783 354 348</p>
         </div>
       </div>
-      <div class="footer-col">
-        <h4>Offers</h4>
-        <a href="pricing.html">TradeMate Journal</a>
-        <a href="forex-course.html">Free Forex Course</a>
-        <a href="index.html#buy-playbook">Trading Playbook PDF</a>
-        <a href="#" onclick="openBrokers(); return false;">Open a Broker Account</a>
-        <a href="https://t.me/+ixOl-P_YUW1iZTI0" target="_blank" rel="noopener noreferrer">Trade Daily with Me</a>
-      </div>
-      <div class="footer-col">
-        <h4>Tools</h4>
-        <a href="pip-calculator.html">Pip Calculator</a>
-        <a href="risk-calculator.html">Risk Calculator</a>
-        <a href="trading-growth-calculator.html">Growth Calculator</a>
-        <a href="pricing.html">TradeMate Journal</a>
-      </div>
-      <div class="footer-col">
-        <h4>Games</h4>
-        <a href="patience-test.html">Patience Test</a>
-        <a href="revenge-breaker.html">Probability Revealer</a>
-      </div>
-      <div class="footer-col">
-        <h4>Contact</h4>
-        <a href="contact.html">Contact Page</a>
-        <a href="https://t.me/+ixOl-P_YUW1iZTI0" target="_blank" rel="noopener noreferrer">Telegram</a>
-        <a href="https://wa.me/256783354348" target="_blank" rel="noopener noreferrer">WhatsApp</a>
-        <a href="mailto:unlimited.worldbankfx@gmail.com">unlimited.worldbankfx@gmail.com</a>
-        <p>+256 783 354 348</p>
+      <div class="footer-bottom">
+        <p>© 2025–2026 WorldBankFx. All rights reserved.</p>
+        <p class="risk-note">Risk warning: forex and CFD trading carry a high risk of loss. Some links on this site are affiliate links and may earn me a commission. Content is educational only, not financial advice.</p>
       </div>
     </div>
-    <div class="footer-bottom">
-      <p>© 2025–2026 WorldBankFx. All rights reserved. | Built with discipline.</p>
-        <p style="margin-top:10px;font-size:0.74rem;line-height:1.6;">Risk warning: forex and CFD trading carry a high risk of loss. Some links on this site are affiliate links and may earn me a commission. Content is educational only, not financial advice.</p>
-    </div>
-  </div>
-</footer>
+  </footer>
 
-<!-- ══ BROKERS MODAL ══ -->
-<div id="brokersModal">
-  <div class="brokers-inner">
-    <button class="brokers-close" onclick="closeBrokers()">×</button>
-    <div class="brokers-eyebrow">Recommended Partners</div>
-    <div class="brokers-title">Our Brokers &amp; Prop Firm</div>
-    <p class="brokers-sub">Open an account under my referral, then join my Telegram channel and follow the pinned message to send me your verified account — you get the Trading Playbook free.</p>
-    <div class="broker-options">
-      <a href="https://one.exnesstrack.org/a/y7scclopum" target="_blank" rel="noopener noreferrer" class="broker-btn" onclick="closeBrokers()">
-        <div class="broker-btn-left">
-          <span class="broker-btn-name">Exness</span>
-          <span class="broker-btn-note">Open under my referral link</span>
-        </div>
-        <span class="broker-btn-icon">→</span>
-      </a>
-      <a href="https://register.hfm.com/sv/en/new-live-account/?refid=374930" target="_blank" rel="noopener noreferrer" class="broker-btn" onclick="closeBrokers()">
-        <div class="broker-btn-left">
-          <span class="broker-btn-name">HFM</span>
-          <span class="broker-btn-note">Open under my referral link</span>
-        </div>
-        <span class="broker-btn-icon">→</span>
-      </a>
-        <a href="https://app.fundingpips.com/register?referral_code=V53TRJL7" target="_blank" rel="noopener noreferrer" class="broker-btn" onclick="closeBrokers()">
+
+  <!-- ══ BROKERS MODAL ══ -->
+  <div id="brokersModal" role="dialog" aria-modal="true" aria-labelledby="brokersTitle" aria-hidden="true">
+    <div class="brokers-inner">
+      <button type="button" class="brokers-close" onclick="closeBrokers()" aria-label="Close">×</button>
+      <div class="brokers-eyebrow">Recommended Partners</div>
+      <div class="brokers-title" id="brokersTitle">Our Brokers &amp; Prop Firm</div>
+      <p class="brokers-sub">Open an account under my referral, then join my Telegram channel and follow the pinned message to send me your verified account — you get the Trading Playbook free.</p>
+      <div class="broker-options">
+        <a href="https://one.exnesstrack.org/a/y7scclopum" target="_blank" rel="noopener noreferrer" class="broker-btn exness" onclick="closeBrokers()">
+          <div class="broker-btn-left">
+            <span class="broker-btn-name">Exness</span>
+            <span class="broker-btn-note">Open under my referral link</span>
+          </div>
+          <span class="broker-btn-icon">→</span>
+        </a>
+        <a href="https://register.hfm.com/sv/en/new-live-account/?refid=374930" target="_blank" rel="noopener noreferrer" class="broker-btn hfm" onclick="closeBrokers()">
+          <div class="broker-btn-left">
+            <span class="broker-btn-name">HFM</span>
+            <span class="broker-btn-note">Open under my referral link</span>
+          </div>
+          <span class="broker-btn-icon">→</span>
+        </a>
+        <a href="https://app.fundingpips.com/register?referral_code=V53TRJL7" target="_blank" rel="noopener noreferrer" class="broker-btn fundingpips" onclick="closeBrokers()">
           <div class="broker-btn-left">
             <span class="broker-btn-name">FundingPips</span>
             <span class="broker-btn-note">Prop firm — trade funded capital</span>
@@ -579,174 +506,9 @@
           </div>
           <span class="broker-btn-icon">→</span>
         </a>
+      </div>
+      <p class="brokers-disclaimer">These are affiliate links: I may earn a commission if you sign up, at no extra cost to you. Clicking a link takes you to the partner's official website. Forex and CFD trading involve significant risk of loss.</p>
     </div>
-    <p class="brokers-disclaimer">These are affiliate links: I may earn a commission if you sign up, at no extra cost to you. Clicking a link takes you to the partner's official website. Forex and CFD trading involve significant risk of loss.</p>
   </div>
-</div>
-
-<button class="back-to-top" id="backToTop" onclick="scrollToTop()">
-  <i class="fas fa-arrow-up"></i>
-</button>
-
-<script>
-  // ===== NAV =====
-  function openBrokers() {
-    document.getElementById('brokersModal').style.display = 'flex';
-  }
-  function closeBrokers() {
-    document.getElementById('brokersModal').style.display = 'none';
-  }
-  document.getElementById('brokersModal').addEventListener('click', e => {
-    if (e.target === document.getElementById('brokersModal')) closeBrokers();
-  });
-  function toggleMobileMenu() {
-    document.getElementById('mobileNav').classList.toggle('active');
-  }
-  function toggleMobileDropdown(el) {
-    const content = el.nextElementSibling;
-    const isActive = content.classList.contains('active');
-    document.querySelectorAll('.mobile-dropdown-content').forEach(c => c.classList.remove('active'));
-    document.querySelectorAll('.mobile-dropdown-toggle i').forEach(i => i.style.transform = 'rotate(0)');
-    if (!isActive) {
-      content.classList.add('active');
-      el.querySelector('i').style.transform = 'rotate(180deg)';
-    }
-  }
-  document.addEventListener('click', function(e) {
-    const nav = document.getElementById('mobileNav');
-    const btn = document.querySelector('.mobile-menu-btn');
-    if (nav.classList.contains('active') && !nav.contains(e.target) && !btn.contains(e.target)) {
-      nav.classList.remove('active');
-    }
-  });
-
-  // ===== PAIR DATA =====
-  // baseCcy = left currency, quoteCcy = right currency
-  // For USD-base pairs (USDJPY, USDCHF etc): pip value = (pip × units) / rate
-  // For USD-quote pairs (EURUSD, GBPUSD etc): pip value = pip × units  (always $10/pip at 1 lot)
-  // For cross pairs (neither is USD): pip value = pip × units × quoteToUSD[quoteCcy]
-  const pairData = {
-    // Majors — USD is quote → fixed $10/pip per lot
-    EURUSD: { pip: 0.0001, contract: 100000, baseCcy: 'EUR', quoteCcy: 'USD' },
-    GBPUSD: { pip: 0.0001, contract: 100000, baseCcy: 'GBP', quoteCcy: 'USD' },
-    AUDUSD: { pip: 0.0001, contract: 100000, baseCcy: 'AUD', quoteCcy: 'USD' },
-    NZDUSD: { pip: 0.0001, contract: 100000, baseCcy: 'NZD', quoteCcy: 'USD' },
-    // Majors — USD is base → divide by rate
-    USDJPY: { pip: 0.01,   contract: 100000, baseCcy: 'USD', quoteCcy: 'JPY' },
-    USDCHF: { pip: 0.0001, contract: 100000, baseCcy: 'USD', quoteCcy: 'CHF' },
-    USDCAD: { pip: 0.0001, contract: 100000, baseCcy: 'USD', quoteCcy: 'CAD' },
-    // Crosses — neither is USD → multiply by quoteToUSD rate
-    EURGBP: { pip: 0.0001, contract: 100000, baseCcy: 'EUR', quoteCcy: 'GBP' },
-    EURJPY: { pip: 0.01,   contract: 100000, baseCcy: 'EUR', quoteCcy: 'JPY' },
-    GBPJPY: { pip: 0.01,   contract: 100000, baseCcy: 'GBP', quoteCcy: 'JPY' },
-    AUDJPY: { pip: 0.01,   contract: 100000, baseCcy: 'AUD', quoteCcy: 'JPY' },
-    CADJPY: { pip: 0.01,   contract: 100000, baseCcy: 'CAD', quoteCcy: 'JPY' },
-    CHFJPY: { pip: 0.01,   contract: 100000, baseCcy: 'CHF', quoteCcy: 'JPY' },
-    EURAUD: { pip: 0.0001, contract: 100000, baseCcy: 'EUR', quoteCcy: 'AUD' },
-    EURCHF: { pip: 0.0001, contract: 100000, baseCcy: 'EUR', quoteCcy: 'CHF' },
-    GBPAUD: { pip: 0.0001, contract: 100000, baseCcy: 'GBP', quoteCcy: 'AUD' },
-    GBPCAD: { pip: 0.0001, contract: 100000, baseCcy: 'GBP', quoteCcy: 'CAD' },
-    // Exotics — USD is base → divide by rate
-    USDZAR: { pip: 0.0001, contract: 100000, baseCcy: 'USD', quoteCcy: 'ZAR' },
-    USDTRY: { pip: 0.0001, contract: 100000, baseCcy: 'USD', quoteCcy: 'TRY' },
-    USDMXN: { pip: 0.0001, contract: 100000, baseCcy: 'USD', quoteCcy: 'MXN' },
-    USDSEK: { pip: 0.0001, contract: 100000, baseCcy: 'USD', quoteCcy: 'SEK' },
-    USDNOK: { pip: 0.0001, contract: 100000, baseCcy: 'USD', quoteCcy: 'NOK' },
-    USDSGD: { pip: 0.0001, contract: 100000, baseCcy: 'USD', quoteCcy: 'SGD' },
-    // Metals & Crypto — all USD-quoted, special contract sizes
-    XAUUSD: { pip: 1,     contract: 100,   baseCcy: 'XAU', quoteCcy: 'USD' },
-    XAGUSD: { pip: 0.01,  contract: 500,   baseCcy: 'XAG', quoteCcy: 'USD' },
-    BTCUSD: { pip: 1,     contract: 1,     baseCcy: 'BTC', quoteCcy: 'USD' },
-    ETHUSD: { pip: 0.01,  contract: 1,     baseCcy: 'ETH', quoteCcy: 'USD' },
-  };
-
-  // Approximate rates: how much 1 unit of this currency is worth in USD
-  // Used for: (a) cross pair quote conversion, (b) USD-base pair division
-  const quoteToUSD = {
-    USD: 1,
-    JPY: 1/149.5,   // 1 JPY = 0.0067 USD  →  pip value / rate
-    CHF: 1/0.885,   // 1 CHF ≈ 1.13 USD
-    CAD: 1/1.355,   // 1 CAD ≈ 0.738 USD
-    GBP: 1.265,
-    AUD: 0.655,
-    NZD: 0.605,
-    EUR: 1.085,
-    ZAR: 1/18.5,
-    TRY: 1/32.5,
-    MXN: 1/17.2,
-    SEK: 1/10.4,
-    NOK: 1/10.6,
-    SGD: 1/1.34,
-  };
-
-  // ===== CALCULATE =====
-  function calculateLive() {
-    const pair     = document.getElementById('currencyPair').value;
-    const lotSize  = parseFloat(document.getElementById('lotSize').value);
-    const pips     = parseFloat(document.getElementById('pipsInput').value);
-
-    if (!pair || isNaN(lotSize) || lotSize <= 0 || isNaN(pips) || pips <= 0) return;
-
-    const data = pairData[pair];
-    if (!data) return;
-
-    const units = lotSize * data.contract;
-
-    // ── Core pip value logic (USD account) ──────────────────────────────
-    // Rule 1: USD is the quote  (EURUSD, GBPUSD, XAUUSD…)
-    //         pip value = pip × units  →  always $10/pip per std lot
-    // Rule 2: USD is the base   (USDJPY, USDCHF, USDCAD…)
-    //         pip value = (pip × units) × quoteToUSD[quoteCcy]
-    //         i.e. divide the raw result by the pair's exchange rate
-    // Rule 3: Cross pair        (EURGBP, EURJPY, GBPJPY…)
-    //         pip value = pip × units × quoteToUSD[quoteCcy]
-    //         i.e. convert the quote currency result to USD
-    // Rules 2 & 3 share the same formula: pip × units × quoteToUSD[quoteCcy]
-    // Rule 1 is just Rule 3 when quoteCcy = 'USD' (quoteToUSD['USD'] = 1)
-    // So one unified formula covers all cases:
-    const conversionRate = quoteToUSD[data.quoteCcy] ?? 1;
-    const pipValueUSD    = units * data.pip * conversionRate;
-
-    // total dollar amount for N pips
-    const totalUSD = pipValueUSD * pips;
-
-    // Label — gold/silver/crypto say "points", forex say "pips"
-    const isMetal  = ['XAUUSD','XAGUSD','BTCUSD','ETHUSD'].includes(pair);
-    const pipWord  = isMetal ? 'points' : 'pips';
-    const pairLabel = pair.slice(0,3) + '/' + pair.slice(3);
-
-    // Update pips label dynamically
-    document.getElementById('pipsLabel').textContent = isMetal ? 'Points' : 'Pips';
-
-    // Format output
-    document.getElementById('resultAmount').textContent = '$' + formatMoney(totalUSD);
-    document.getElementById('resultContext').textContent =
-      lotSize + ' lot' + (lotSize !== 1 ? 's' : '') + ' · ' + pips + ' ' + pipWord + ' · ' + pairLabel;
-    document.getElementById('resultHint').textContent = 'profit or loss on this move';
-
-    document.getElementById('resultSection').classList.add('show');
-  }
-
-  function formatMoney(n) {
-    if (n >= 1000000) return (n/1000000).toFixed(2) + 'M';
-    if (n >= 1000)    return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-    return n.toLocaleString('en-US', { minimumFractionDigits: 2, maximumFractionDigits: 2 });
-  }
-  function formatUnits(n) {
-    if (n >= 1e6) return (n/1e6).toFixed(2) + 'M';
-    if (n >= 1e3) return (n/1e3).toFixed(2) + 'K';
-    return n.toFixed(2);
-  }
-  function getCurrencySymbol(ccy) {
-    const s = { USD:'$', EUR:'€', GBP:'£', JPY:'¥', CHF:'Fr', AUD:'A$', CAD:'C$', NZD:'NZ$' };
-    return s[ccy] || ccy + ' ';
-  }
-
-  window.addEventListener('DOMContentLoaded', () => { calculateLive(); });
-  function scrollToTop() { window.scrollTo({ top: 0, behavior: 'smooth' }); }
-  window.addEventListener('scroll', () => {
-    document.getElementById('backToTop').classList.toggle('show', window.pageYOffset > 300);
-  });
-</script>
 </body>
 </html>

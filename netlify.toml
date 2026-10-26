@@ -1,24 +1,63 @@
 [build]
   functions = "netlify/functions"
 
-# Security & SEO headers for all pages
+# ─────────────────────────────────────────────────────────────────────────────
+# Security headers (all responses)
+#
+# Content-Security-Policy notes
+#  • Scripts and styles load only from this site (own domain, no CDNs). All page code lives in /assets.
+#  • script-src-attr 'unsafe-inline' is kept only because the pages still use onclick="" attributes;
+#    injected <script> tags are blocked.
+#  • PayPal + Supabase hosts are allowed because checkout buttons and course sign-in need them.
+#    If you add another third-party script (analytics, chat widget…), add its host here.
+# ─────────────────────────────────────────────────────────────────────────────
 [[headers]]
   for = "/*"
   [headers.values]
-    X-Frame-Options = "DENY"
-    X-Content-Type-Options = "nosniff"
-    X-XSS-Protection = "1; mode=block"
-    Referrer-Policy = "strict-origin-when-cross-origin"
-    Permissions-Policy = "camera=(), microphone=(), geolocation=()"
+    Content-Security-Policy = "default-src 'self'; script-src 'self' https://www.paypal.com https://*.paypal.com https://*.paypalobjects.com; script-src-attr 'unsafe-inline'; style-src 'self' 'unsafe-inline'; img-src 'self' data: https:; font-src 'self'; connect-src 'self' https://ssemqcoabqinyherbhbx.supabase.co https://*.paypal.com https://*.paypalobjects.com; frame-src https://*.paypal.com; form-action 'self' https://*.paypal.com; base-uri 'self'; object-src 'none'; frame-ancestors 'none'; upgrade-insecure-requests"
     Strict-Transport-Security = "max-age=31536000; includeSubDomains; preload"
+    X-Content-Type-Options = "nosniff"
+    X-Frame-Options = "DENY"
+    Referrer-Policy = "strict-origin-when-cross-origin"
+    Permissions-Policy = "camera=(), microphone=(), geolocation=(), usb=(), interest-cohort=()"
+    Cross-Origin-Opener-Policy = "same-origin-allow-popups"
+    X-Permitted-Cross-Domain-Policies = "none"
 
-# Cache images for performance (Core Web Vitals = ranking signal)
+# ─────────────────────────────────────────────────────────────────────────────
+# Caching (Core Web Vitals are a ranking signal)
+#  • Fonts, icon font and vendored libraries never change under the same name → cache for a year.
+#  • CSS/JS/HTML keep Netlify's default (revalidate on every visit, 304 when unchanged) so edits go live instantly.
+# ─────────────────────────────────────────────────────────────────────────────
+[[headers]]
+  for = "/assets/fonts/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/fa/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
+[[headers]]
+  for = "/assets/vendor/*"
+  [headers.values]
+    Cache-Control = "public, max-age=31536000, immutable"
+
 [[headers]]
   for = "/*.jpg"
   [headers.values]
     Cache-Control = "public, max-age=2592000"
 
-# Sitemap & robots content-type
+[[headers]]
+  for = "/*.png"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
+[[headers]]
+  for = "/*.svg"
+  [headers.values]
+    Cache-Control = "public, max-age=2592000"
+
 [[headers]]
   for = "/sitemap.xml"
   [headers.values]
@@ -30,10 +69,24 @@
   [headers.values]
     Cache-Control = "public, max-age=86400"
 
-# Clean URL redirects — ensure .html never reaches Google
+# ─────────────────────────────────────────────────────────────────────────────
+# Clean URLs — .html never reaches Google; retired pages and old names go to the closest live page
+# ─────────────────────────────────────────────────────────────────────────────
+[[redirects]]
+  from = "/index.html"
+  to = "/"
+  status = 301
+  force = true
+
 [[redirects]]
   from = "/pip-calculator.html"
   to = "/pip-calculator"
+  status = 301
+  force = true
+
+[[redirects]]
+  from = "/risk-calculator.html"
+  to = "/risk-calculator"
   status = 301
   force = true
 
@@ -73,12 +126,14 @@
   status = 301
   force = true
 
+# Old name of the Revenge Breaker game
 [[redirects]]
-  from = "/traders-playground.html"
-  to = "/patience-test"
+  from = "/probability-revealer"
+  to = "/revenge-breaker"
   status = 301
   force = true
 
+# Retired pages
 [[redirects]]
   from = "/traders-playground"
   to = "/patience-test"
@@ -86,8 +141,8 @@
   force = true
 
 [[redirects]]
-  from = "/chart-second-eye.html"
-  to = "/risk-calculator"
+  from = "/traders-playground.html"
+  to = "/patience-test"
   status = 301
   force = true
 
@@ -98,8 +153,8 @@
   force = true
 
 [[redirects]]
-  from = "/trade-partner.html"
-  to = "/pricing"
+  from = "/chart-second-eye.html"
+  to = "/risk-calculator"
   status = 301
   force = true
 
@@ -110,13 +165,7 @@
   force = true
 
 [[redirects]]
-  from = "/risk-calculator.html"
-  to = "/risk-calculator"
-  status = 301
-  force = true
-
-[[redirects]]
-  from = "/index.html"
-  to = "/"
+  from = "/trade-partner.html"
+  to = "/pricing"
   status = 301
   force = true
