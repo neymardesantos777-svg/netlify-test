@@ -2438,7 +2438,7 @@ function downloadCert() {
   const el = document.getElementById('cert-display');
   const certContent = el.innerText;
   const blob = new Blob([
-    `WORLDBANKFX\n${'='.repeat(50)}\n${certContent}\n${'='.repeat(50)}\nVisit: worldbankfx.netlify.app`
+    `WORLDBANKFX\n${'='.repeat(50)}\n${certContent}\n${'='.repeat(50)}\nVisit: worldbankfx.ugfx.workers.dev`
   ], {type:'text/plain'});
   const a = document.createElement('a');
   a.href = URL.createObjectURL(blob);
@@ -2449,7 +2449,7 @@ function downloadCert() {
 
 function shareCert() {
   const t = CURRICULUM[quizState.track];
-  const text = `I just passed the ${t.name} Aptitude Test at WorldBankFx's Free Forex Course! 🏆 Check out the course at worldbankfx.netlify.app`;
+  const text = `I just passed the ${t.name} Aptitude Test at WorldBankFx's Free Forex Course! 🏆 Check out the course at worldbankfx.ugfx.workers.dev`;
   if(navigator.share) navigator.share({title:'My Forex Certificate',text});
   else { navigator.clipboard.writeText(text); showToast('Share text copied!','success'); }
 }

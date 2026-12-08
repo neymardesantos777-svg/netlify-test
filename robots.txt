@@ -1,5 +1,4 @@
 User-agent: *
 Allow: /
-Disallow: /netlify/
 
-Sitemap: https://worldbankfx.netlify.app/sitemap.xml
+Sitemap: https://worldbankfx.ugfx.workers.dev/sitemap.xml

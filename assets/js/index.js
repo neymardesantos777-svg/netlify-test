@@ -67,7 +67,7 @@
     });
 
     // ── Direct payment links (for Telegram, YouTube, etc.) ──
-    // worldbankfx.netlify.app/#buy-playbook  and  worldbankfx.netlify.app/#join-room open the payment window.
+    // worldbankfx.ugfx.workers.dev/#buy-playbook  and  worldbankfx.ugfx.workers.dev/#join-room open the payment window.
     function checkPayHash() {
       const h = window.location.hash;
       if (h === '#buy-playbook') openPayment('Trading Playbook PDF — 5 Pages', '$9.99');
