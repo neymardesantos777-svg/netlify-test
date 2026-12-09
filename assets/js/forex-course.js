@@ -98,16 +98,13 @@ const CURRICULUM = {
             content: `
 <div class="quick-take">
   <div class="quick-take-label"><i class="fas fa-bolt"></i> Quick Take</div>
-  <div class="quick-take-row"><i class="fas fa-check"></i><span>Forex is the world's biggest market — <strong>~$9.6 trillion</strong> traded every single day, open 24/5.</span></div>
-  <div class="quick-take-row"><i class="fas fa-check"></i><span>You always trade one currency <strong>against</strong> another — there's no single "forex price," only pairs.</span></div>
-  <div class="quick-take-row"><i class="fas fa-check"></i><span>No central exchange — banks, brokers and traders deal directly with each other worldwide.</span></div>
+  <div class="quick-take-row"><i class="fas fa-check"></i><span>Forex is the biggest market on Earth: about <strong>$9.6 trillion</strong> changes hands every day.</span></div>
+  <div class="quick-take-row"><i class="fas fa-check"></i><span>Every trade is a <strong>swap</strong>: one currency for another. Never just one alone.</span></div>
+  <div class="quick-take-row"><i class="fas fa-check"></i><span>No central building. It runs through banks, brokers and screens, <strong>24 hours, 5 days a week</strong>.</span></div>
 </div>
-<h3>What is the Foreign Exchange Market?</h3>
-<p>The <strong>Foreign Exchange market</strong>, or <em>Forex (FX)</em>, is the world's largest and most liquid financial market. It is where currencies are bought and sold — and it operates <strong>24 hours a day, 5 days a week</strong>, across major financial centres around the globe.</p>
-<div class="callout">
-  <div class="callout-title">📊 Quick Fact</div>
-  According to the Bank for International Settlements' 2025 Triennial Survey, the Forex market now processes roughly <strong>$9.6 trillion USD</strong> in transactions every single day (up from $7.5 trillion in 2022) — several times the combined daily trading volume of every stock exchange on earth. This figure is only updated once every three years, so expect it to be revised again in 2028.
-</div>
+<div class="prof-says"><span class="pf-face">🎓</span><p>Ever swapped dollars for shillings at an airport kiosk? Congratulations, you have already done a forex trade. We are just going to do it on purpose, and with a plan.</p></div>
+<h3>So what is forex, really?</h3>
+<p><strong>Forex</strong> (FX, or foreign exchange) is the market where currencies are swapped for each other. A company in Uganda buys machines from Japan. Japan wants Yen, not Shillings. So someone swaps Shillings for Yen. That swap is forex.</p>
 <div class="diagram-box">
 <svg viewBox="0 0 700 220" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Bar chart comparing daily Forex turnover to other major markets">
 <text x="350" y="22" text-anchor="middle" class="title">Average Daily Trading Volume (USD)</text>
@@ -127,70 +124,66 @@ const CURRICULUM = {
 </svg>
 <div class="diagram-caption">Forex dwarfs every other financial market in daily turnover. *Equities/Treasuries figures are rough public estimates shown for scale, not precise BIS data.</div>
 </div>
-<h3>Why Does Forex Exist?</h3>
-<p>Forex exists because of international trade and investment. When a company in Uganda buys goods from Japan, it must pay in Japanese Yen. To do that, it exchanges Ugandan Shillings for Yen — that's a forex transaction. Governments, banks, corporations, tourists, and traders all participate.</p>
-<h3>Who Are the Market Participants?</h3>
-<ul>
-  <li><strong>Central Banks</strong> — Set monetary policy and intervene in currency markets (e.g. Bank of Uganda, US Federal Reserve)</li>
-  <li><strong>Commercial Banks</strong> — Handle the bulk of forex volume between institutions</li>
-  <li><strong>Hedge Funds & Investment Firms</strong> — Trade for profit and portfolio management</li>
-  <li><strong>Corporations</strong> — Exchange currency for international business</li>
-  <li><strong>Retail Traders</strong> — That's us! We access the market through brokers</li>
-</ul>
-<h3>The Interbank Market</h3>
-<p>The top layer of the forex market is called the <strong>interbank market</strong>. This is where the world's largest banks trade directly with each other. Retail traders like us never access this directly — we go through a <em>broker</em> who routes our orders into the wider market.</p>
-<div class="callout cyan">
-  <div class="callout-title">💡 Key Insight</div>
-  Because there is no central exchange in forex (unlike stocks), prices can vary slightly between brokers. The market is <strong>decentralised</strong> — it runs across a global network.
+<h3>Who is playing?</h3>
+<p>Picture a pyramid, upside down. The few giants at the top move the most money. You are at the bottom, and there are lots of us.</p>
+<div class="diagram-box">
+<svg viewBox="0 0 700 250" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="Four layers of the forex market from central banks to retail traders">
+<rect x="230" y="15" width="240" height="46" rx="8" fill="var(--bg-inset)" stroke="var(--border)"/><text x="350" y="43" text-anchor="middle" font-size="14" font-weight="700">Central banks and big banks</text>
+<rect x="170" y="69" width="360" height="46" rx="8" fill="var(--bg-inset)" stroke="var(--border)"/><text x="350" y="97" text-anchor="middle" font-size="14" font-weight="700">Hedge funds and companies</text>
+<rect x="110" y="123" width="480" height="46" rx="8" fill="var(--bg-inset)" stroke="var(--border)"/><text x="350" y="151" text-anchor="middle" font-size="14" font-weight="700">Brokers (the doorway for us)</text>
+<rect x="50" y="177" width="600" height="46" rx="8" fill="var(--gold)"/><text x="350" y="205" text-anchor="middle" font-size="15" font-weight="800" style="fill:var(--on-accent)">You: retail traders</text>
+</svg>
+<div class="diagram-caption">The top layer is called the interbank market. We reach it through a broker.</div>
 </div>
-<h3>Why Trade Forex?</h3>
+<div class="callout cyan"><div class="callout-title">💡 Why prices differ a little</div>There is no single exchange, so two brokers can show slightly different prices. Same ocean, different beaches.</div>
+<h3>Why people like it</h3>
 <ul>
-  <li>Extreme liquidity — you can enter and exit instantly</li>
-  <li>Low barriers to entry — start with a small account</li>
-  <li>Trade in both directions — profit from rising <em>and</em> falling markets</li>
-  <li>Leverage available — control large positions with small capital</li>
-  <li>Available almost around the clock</li>
+<li><strong>Always busy:</strong> you can enter and exit quickly.</li>
+<li><strong>Small start:</strong> you do not need a fortune.</li>
+<li><strong>Two directions:</strong> you can profit when a price rises or falls.</li>
 </ul>
-<div class="callout red">
-  <div class="callout-title">⚠️ Risk Warning</div>
-  The same leverage that multiplies profits also multiplies losses. Most new traders lose money. This course exists to help you be in the minority that doesn't.
-</div>`
+<div class="callout red"><div class="callout-title">⚠️ Honest warning</div>Leverage multiplies wins and losses. Most beginners lose money. This course exists to put you in the minority that does not.</div>`
           },
           {
             id: 'b1-2',
             title: 'Currency Pairs Explained',
             duration: '10 min',
             content: `
-<h3>What is a Currency Pair?</h3>
-<p>In forex, you never trade a single currency. You always trade one currency <strong>against</strong> another. This is called a <strong>currency pair</strong>.</p>
-<div class="definition-box">
-  <div class="def-term">Currency Pair</div>
-  <div class="def-text">A price quote of the exchange rate for two different currencies. The first currency is the <strong>base currency</strong>, and the second is the <strong>quote currency</strong>.</div>
+<div class="quick-take">
+  <div class="quick-take-label"><i class="fas fa-bolt"></i> Quick Take</div>
+  <div class="quick-take-row"><i class="fas fa-check"></i><span>A pair is a <strong>price tag</strong>: how much of one currency buys one unit of another.</span></div>
+  <div class="quick-take-row"><i class="fas fa-check"></i><span>First currency = <strong>base</strong> (the thing). Second = <strong>quote</strong> (the money you pay).</span></div>
+  <div class="quick-take-row"><i class="fas fa-check"></i><span><strong>Buy</strong> the pair = bet the base gets stronger. <strong>Sell</strong> = bet it gets weaker.</span></div>
 </div>
-<p>Example: <strong>EUR/USD = 1.0850</strong></p>
-<p>This means 1 Euro (base) costs 1.0850 US Dollars (quote). If you BUY EUR/USD, you are buying Euros and selling Dollars. If you SELL EUR/USD, you are selling Euros and buying Dollars.</p>
-<h3>The Three Categories of Pairs</h3>
+<div class="prof-says"><span class="pf-face">🥭</span><p>Think of a market stall: 1 mango costs 2,000 shillings. Mango is the base, shillings are the quote. EUR/USD works the same way, with fancier mangoes.</p></div>
+<h3>Reading a pair in 5 seconds</h3>
+<div class="diagram-box">
+<svg viewBox="0 0 700 230" xmlns="http://www.w3.org/2000/svg" role="img" aria-label="EUR/USD 1.0850 means one euro costs 1.0850 dollars">
+<rect x="60" y="30" width="230" height="90" rx="12" fill="var(--gold)"/><text x="175" y="72" text-anchor="middle" font-size="30" font-weight="800" style="fill:var(--on-accent)">EUR</text><text x="175" y="100" text-anchor="middle" font-size="13" style="fill:var(--on-accent)">base: the "mango"</text>
+<text x="350" y="86" text-anchor="middle" font-size="34" font-weight="700">/</text>
+<rect x="410" y="30" width="230" height="90" rx="12" fill="var(--bg-inset)" stroke="var(--border)"/><text x="525" y="72" text-anchor="middle" font-size="30" font-weight="800">USD</text><text x="525" y="100" text-anchor="middle" font-size="13" style="fill:var(--muted)">quote: the price in dollars</text>
+<text x="350" y="165" text-anchor="middle" font-size="22" font-weight="700">EUR/USD = 1.0850</text>
+<text x="350" y="195" text-anchor="middle" font-size="14" style="fill:var(--muted)">1 euro costs 1.0850 dollars</text>
+</svg>
+<div class="diagram-caption">Base first, quote second. Always.</div>
+</div>
+<p><strong>Buy EUR/USD</strong> means you buy euros and pay with dollars. <strong>Sell EUR/USD</strong> means the reverse.</p>
+<h3>The three families</h3>
 <table class="data-table">
   <tr><th>Category</th><th>Description</th><th>Examples</th></tr>
   <tr><td><strong>Majors</strong></td><td>Pairs that include USD. Most traded, most liquid.</td><td>EUR/USD, GBP/USD, USD/JPY, USD/CHF, AUD/USD, USD/CAD, NZD/USD</td></tr>
   <tr><td><strong>Minors (Crosses)</strong></td><td>Pairs without USD. Still liquid.</td><td>EUR/GBP, EUR/JPY, GBP/JPY, AUD/JPY</td></tr>
   <tr><td><strong>Exotics</strong></td><td>One major + one emerging market currency. Wider spreads.</td><td>USD/ZAR, USD/TRY, EUR/SEK, USD/UGX</td></tr>
 </table>
-<h3>Reading a Currency Pair</h3>
-<p>Always read it as: <em>"How much of the quote currency do I need to buy one unit of the base currency?"</em></p>
-<div class="formula-box">GBP/USD = 1.2700 → You need $1.27 to buy £1</div>
-<h3>The Most Traded Pairs</h3>
+<h3>The famous five</h3>
 <ul>
-  <li><strong>EUR/USD</strong> — Euro vs US Dollar. Most traded pair in the world (~23% of all volume)</li>
-  <li><strong>USD/JPY</strong> — Dollar vs Yen. Known for sharp, volatile moves</li>
-  <li><strong>GBP/USD</strong> — "Cable". Known for large pip movements</li>
-  <li><strong>AUD/USD</strong> — "Aussie". Often correlates with commodity prices</li>
-  <li><strong>XAU/USD</strong> — Gold vs Dollar. Technically a commodity but traded like a pair</li>
+<li><strong>EUR/USD:</strong> the most traded pair on the planet.</li>
+<li><strong>USD/JPY:</strong> quick and lively.</li>
+<li><strong>GBP/USD:</strong> nicknamed "Cable", known for big swings.</li>
+<li><strong>AUD/USD:</strong> the "Aussie", moves with commodities.</li>
+<li><strong>XAU/USD:</strong> gold priced in dollars.</li>
 </ul>
-<div class="callout green">
-  <div class="callout-title">✅ Beginner Tip</div>
-  As a beginner, focus on <strong>one or two major pairs</strong>. EUR/USD is a great starting point — it has the tightest spreads and the most analysis available.
-</div>`
+<div class="callout green"><div class="callout-title">✅ Beginner tip</div>Pick one major pair, ideally <strong>EUR/USD</strong>, and get to know its mood before you meet any others.</div>`
           },
           {
             id: 'b1-3',

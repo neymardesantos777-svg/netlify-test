@@ -351,3 +351,19 @@ h1, h2, h3, h4, .landing-title, .track-title, .quiz-title, .results-title, .moda
 .amd-price { stroke:var(--gold); stroke-width:3; fill:none; }
 .amd-lbl { font-size:12px; font-family:var(--font-body); fill:var(--text); }
 .amd-zone { opacity:0.08; }
+
+/* ===== Professor-style type refresh (additive) ===== */
+.landing-title { font-family:var(--font-display); font-weight:600; font-optical-sizing:auto; text-transform:none; letter-spacing:-.02em; line-height:1.08; font-size:clamp(2.3rem,6.2vw,4.4rem); background:none; -webkit-text-fill-color:currentColor; color:var(--heading); animation:none; text-wrap:balance; margin-bottom:22px; }
+.landing-title::after { content:''; display:block; width:130px; height:9px; margin:16px auto 0; background:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 130 9'%3E%3Cpath d='M2 6 Q16 0 32 5 T64 5 T96 5 T128 3' fill='none' stroke='%23c9a227' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center/contain no-repeat; }
+.landing-badge span { font-family:var(--font-body); text-transform:none; letter-spacing:.02em; font-size:.82rem; }
+.landing-tagline { font-family:var(--font-display); font-style:italic; font-weight:400; color:var(--text); }
+.landing-sub { font-size:1.08rem; color:var(--text); max-width:560px; }
+.lesson-title { font-weight:600; letter-spacing:-.015em; text-wrap:balance; }
+.lesson-body h3 { font-family:var(--font-display); font-weight:600; color:var(--heading); letter-spacing:-.01em; font-size:clamp(1.25rem,1.2vw + 1rem,1.55rem); }
+.lesson-body strong { color:var(--heading); background:linear-gradient(transparent 62%, rgba(212,175,55,.32) 62%); padding:0 2px; }
+.lesson-body em { color:inherit; }
+.callout-title { font-family:var(--font-display); text-transform:none; letter-spacing:0; font-size:1rem; font-weight:600; }
+.prof-says { display:flex; gap:14px; align-items:flex-start; background:var(--surface2); border:1px dashed var(--border-strong,var(--border)); border-radius:14px; padding:16px 18px; margin:22px 0; }
+.prof-says .pf-face { font-size:1.8rem; line-height:1; }
+.prof-says p { margin:0; font-family:var(--font-display); font-size:1.05rem; line-height:1.55; color:var(--heading); }
+.diagram-box svg text { fill:var(--heading); font-family:var(--font-body); }
